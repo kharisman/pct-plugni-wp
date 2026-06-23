@@ -1,0 +1,106 @@
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Form & Progress -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Progress Tracker -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant">
+<div class="flex items-center justify-between relative">
+<!-- Connector Line -->
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-surface-container-high -translate-y-1/2 z-0"></div>
+<div class="absolute top-1/2 left-0 w-0 h-0.5 bg-primary -translate-y-1/2 z-0 transition-all duration-500" id="progress-bar"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold">1</div>
+<span class="font-label-sm text-label-sm text-primary uppercase">Registration</span>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-bold">2</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Document</span>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-bold">3</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Payment</span>
+</div>
+</div>
+</div>
+<!-- Form Section -->
+<section class="bg-surface-container-lowest p-8 md:p-12 rounded-xl border border-outline-variant shadow-sm">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-2">Formulir Pendaftaran</h1>
+<p class="font-body-md text-on-surface-variant mb-12">Lengkapi data diri Anda dengan teliti untuk memulai perjalanan akademik di Universitas Kita.</p>
+{{FORM}}
+</section>
+</div>
+<!-- Right Column: Info & Deadlines -->
+<aside class="lg:col-span-4 space-y-gutter">
+<!-- Important Dates Card -->
+<div class="bg-surface-container-highest p-8 rounded-xl border border-outline-variant">
+<h3 class="font-headline-md text-headline-md text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined fill-icon">event</span>
+                        Tanggal Penting
+                    </h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg bg-primary/10 flex flex-col items-center justify-center border border-primary/20">
+<span class="font-bold text-primary">15</span>
+<span class="text-[10px] uppercase font-bold text-primary">MEI</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Penutupan Gelombang 2</h4>
+<p class="text-sm text-on-surface-variant">Batas akhir pengumpulan dokumen fisik.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg bg-secondary/10 flex flex-col items-center justify-center border border-secondary/20">
+<span class="font-bold text-secondary">20</span>
+<span class="text-[10px] uppercase font-bold text-secondary">JUN</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Ujian Seleksi Online</h4>
+<p class="text-sm text-on-surface-variant">Melalui portal LMS Universitas Kita.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg bg-primary/10 flex flex-col items-center justify-center border border-primary/20">
+<span class="font-bold text-primary">05</span>
+<span class="text-[10px] uppercase font-bold text-primary">JUL</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Pengumuman Kelulusan</h4>
+<p class="text-sm text-on-surface-variant">Hasil dapat dilihat di akun pendaftar.</p>
+</div>
+</div>
+</div>
+<a class="mt-8 block text-center py-3 border border-primary text-primary rounded-lg font-bold hover:bg-primary hover:text-on-primary transition-all" href="#">
+                        Unduh Brosur Lengkap
+                    </a>
+</div>
+<!-- Bento Style Info Cards -->
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-secondary-container p-6 rounded-xl relative overflow-hidden group">
+<div class="relative z-10">
+<h4 class="font-bold text-on-secondary-container mb-2">Beasiswa Unggulan</h4>
+<p class="text-sm text-on-secondary-container/80">Diskon uang pangkal hingga 100% bagi siswa berprestasi.</p>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-8xl text-on-secondary-container/10 group-hover:scale-110 transition-transform">school</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant">
+<h4 class="font-bold text-on-surface mb-2">Bantuan Teknis</h4>
+<p class="text-sm text-on-surface-variant mb-4">Butuh panduan pengisian formulir?</p>
+<div class="flex items-center gap-2 text-primary font-bold text-sm cursor-pointer hover:underline">
+                            Lihat Tutorial Video <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Admissions Image Section -->
+<div class="rounded-xl overflow-hidden h-64 relative">
+<div class="bg-cover bg-center w-full h-full transform hover:scale-105 transition-transform duration-700" data-alt="A modern university campus exterior featuring Indonesian architecture fused with futuristic glass elements. Several diverse Indonesian students in smart casual attire are walking and talking cheerfully near a lush green garden area. The lighting is warm golden hour sunlight, giving a prestigious and inviting academic atmosphere in a high-key vibrant color palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkQ1bVTMl9y959SchTKr0GsjVMT7bqo4CoV1ny4QQGEJdmYu52yLijc8D7s3ORlY9qXliVDKXx5TazlPRp8h5SYciVMZH6-cgOx3PF4qlflq8XYIavB8R5wcR8g_7-BKPN8bByyH-TZkhRag2UDDVzx4TE64F7YInXGIlAjJngsMCBfXN_1O097xLVGoSNQfa5D1XHYDW8zVq0xucSLYelGu_Ghtf0YRdxPbg1oAbQ0jgtiFGuRCZTcZjcxdcBAi_vdWeNUH_bUt4')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6">
+<p class="text-white font-bold">Mulai Masa Depanmu Hari Ini.</p>
+</div>
+</div>
+</aside>
+</div>
+</main>

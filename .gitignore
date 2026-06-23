@@ -1,0 +1,5 @@
+*.zip
+*.log
+php_errorlog
+node_modules/
+.DS_Store

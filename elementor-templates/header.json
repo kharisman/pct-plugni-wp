@@ -1,0 +1,37 @@
+{
+  "title": "PCT Header",
+  "type": "header",
+  "content": [
+    {
+      "id": "936e9aa",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "content_width": "full"
+      },
+      "elements": [
+        {
+          "id": "3aefbf2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "9230ebb",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<nav class=\"fixed top-0 w-full z-50 bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-xl border-b border-outline-variant dark:border-outline shadow-sm\">\n<div class=\"flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto\">\n<a href=\"/\"><div class=\"font-display-lg-mobile text-display-lg-mobile font-bold text-primary dark:text-inverse-primary\"><img src=\"https://palcomtech.ac.id/wp-content/uploads/2022/08/LOGO-PCT-BARU-lagi-2-1-2048x683.png\" alt=\"PalComTech\" class=\"h-10 w-auto\"/></div></a>\n<div class=\"hidden md:flex items-center gap-8\">\n<a class=\"text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md\" href=\"/programs\">Programs</a>\n<a class=\"text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md\" href=\"/admission\">Admission</a>\n<a class=\"text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md\" href=\"/campus-life\">Campus Life</a>\n</div>\n<button class=\"bg-primary text-on-primary px-6 py-2.5 rounded-lg font-semibold active:scale-95 duration-200 transition-transform hover:bg-primary-container hover:text-on-primary-container\">\n                Daftar Sekarang            </button>\n</div>\n</nav>"
+              }
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ]
+}
